@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">LTH862006</h1>
 
-<!--
-**LTH862006/LTH862006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Một vài dự án mình muốn giới thiệu trên GitHub</p>
 
-Here are some ideas to get you started:
+## 📌 Dự án nổi bật
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LTH862006/Website_Ontaptracnghiem_LMS"><strong>Website Ôn tập trắc nghiệm LMS</strong></a><br>
+      <sub>PHP · <a href="https://github.com/LTH862006/Website_Ontaptracnghiem_LMS">Xem repository</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nghoangming/502045-smart-campus-room-reservation"><strong>Smart Campus Room Reservation</strong></a><br>
+      <sub>Java · <a href="https://github.com/nghoangming/502045-smart-campus-room-reservation">Xem repository</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fragilov/PTTKYC"><strong>PTTKYC</strong></a><br>
+      <sub>Java · <a href="https://github.com/fragilov/PTTKYC">Xem repository</a></sub>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+## 📈 Hoạt động GitHub
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/LTH862006" alt="Biểu đồ đóng góp GitHub của LTH862006" />
+</p>
