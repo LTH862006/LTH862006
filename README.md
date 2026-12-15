@@ -1,6 +1,6 @@
 # LTH | Portfolio
 
-Tôi phát triển ứng dụng web với **Java, Node.js và PHP**, đồng thời dùng **Python** để phân tích dữ liệu và thử nghiệm các mô hình học máy.
+Tôi phát triển ứng dụng web với **Java, Node.js và PHP**,thử nghiệm các mô hình học máy, đồng thời kết nối bài toán nghiệp vụ với dữ liệu và giải pháp công nghệ, thông qua phân tích yêu cầu, thiết kế cơ sở dữ liệu, phát triển web/API và phân tích dữ liệu bằng Python.
 
 ## Ứng dụng web và API
 
