@@ -30,8 +30,5 @@ Mỗi thư mục trong [projects](https://github.com/LTH862006/LTH862006/tree/ma
 </details>
 
 <details>
-<summary>Hoạt động trên GitHub</summary>
-
-![Biểu đồ đóng góp GitHub của LTH862006](https://ghchart.rshah.org/LTH862006)
 
 </details>
