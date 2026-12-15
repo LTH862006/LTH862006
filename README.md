@@ -27,8 +27,4 @@ git clone --recurse-submodules https://github.com/LTH862006/LTH862006.git
 
 Mỗi thư mục trong [projects](https://github.com/LTH862006/LTH862006/tree/main/projects) có phần giới thiệu và một thư mục `source` trỏ tới phiên bản mã nguồn của dự án đó.
 
-</details>
 
-<details>
-
-</details>
