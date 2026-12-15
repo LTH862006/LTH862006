@@ -1,0 +1,18 @@
+[submodule "smart-campus"]
+	path = projects/smart-campus/source
+	url = https://github.com/LTH862006/Smart-Campus-Room-Reservation.git
+[submodule "volthub"]
+	path = projects/volthub/source
+	url = https://github.com/LTH862006/volthub-ecommerce.git
+[submodule "lms"]
+	path = projects/lms/source
+	url = https://github.com/LTH862006/Website_Ontaptracnghiem_LMS.git
+[submodule "restful-api"]
+	path = projects/restful-api/source
+	url = https://github.com/LTH862006/restful-api.git
+[submodule "data-mining"]
+	path = projects/data-mining/source
+	url = https://github.com/LTH862006/NYC-taxi_Data-Mining.git
+[submodule "machine-learning"]
+	path = projects/machine-learning/source
+	url = https://github.com/LTH862006/Machine-Learning.git
