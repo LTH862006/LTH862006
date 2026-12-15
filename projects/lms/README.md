@@ -1,4 +1,4 @@
-[Về portfolio](../../README.md) · [Video demo](https://www.youtube.com/watch?v=LcDIMHIlToo) · [Mã nguồn và hướng dẫn chạy](https://github.com/LTH862006/Website_Ontaptracnghiem_LMS)
+[Về portfolio](../../README.md) · **[Mở website](https://onthitracnghiem.site.je/)** · [Video demo](https://www.youtube.com/watch?v=LcDIMHIlToo) · [Mã nguồn và hướng dẫn chạy](https://github.com/LTH862006/Website_Ontaptracnghiem_LMS)
 
 # LMS | Ôn tập và thi thử trắc nghiệm
 
